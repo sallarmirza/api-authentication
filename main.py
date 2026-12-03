@@ -11,7 +11,7 @@ from sqlmodel import Session, select
 from model import Token, engine, create_db
 
 
-# Application startup and shutdown
+# On start up
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     create_db()

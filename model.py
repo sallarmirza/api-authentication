@@ -1,10 +1,10 @@
 
 from sqlmodel import Field, SQLModel, create_engine
-from config import Config
+from config import config
 
 
 engine = create_engine(
-    Config.db_url,
+    config.db_url,
     echo=True
 )
 
